@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;700&display=swap');
+
+@layer base {
+  html, body {
+    /* ADD these styles */
+    height: 100%;
+    margin: 0;
+  }
+  :root {
+    /* Dark mode colors by default */
+    --color-primary: #121212;
+    --color-secondary: #1e1e1e;
+    --color-accent: #e50914; /* Netflix Red */
+    --color-text: #ffffff;
+    --color-text-secondary: #a0a0a0;
+  }
+  .light {
+    /* Light mode colors */
+    --color-primary: #ffffff;
+    --color-secondary: #f0f0f0;
+    --color-accent: #e50914;
+    --color-text: #121212;
+    --color-text-secondary: #5a5a5a;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none; 
+  scrollbar-width: none; 
+}
